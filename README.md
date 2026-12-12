@@ -4,6 +4,8 @@
 
 > Dibangun untuk Mini Hackathon **Everyday Problem Solver with AI** — terintegrasi dengan **Google AI Studio** dan di-deploy secara publik di **Google Cloud Run**.
 
+![StrukMate Home Dashboard](docs/dashboard-home.png)
+
 ---
 
 ## Problem Statement
